@@ -15,5 +15,6 @@ module SmartTodo
     autoload :Base,                   "smart_todo/dispatchers/base"
     autoload :Slack,                  "smart_todo/dispatchers/slack"
     autoload :Output,                 "smart_todo/dispatchers/output"
+    autoload :Jsonl,                  "smart_todo/dispatchers/jsonl"
   end
 end

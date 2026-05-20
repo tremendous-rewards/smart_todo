@@ -15,6 +15,8 @@ module SmartTodo
             Slack
           when nil, "output"
             Output
+          when "jsonl"
+            Jsonl
           end
         end
 

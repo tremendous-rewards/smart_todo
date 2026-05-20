@@ -69,6 +69,9 @@ module SmartTodo
         opts.on("--repo [REPO]", "Repository name to include in notifications") do |repo|
           @options[:repo] = repo || File.basename(Dir.pwd)
         end
+        opts.on("--output-file FILE", "Write JSON output to FILE instead of stdout (jsonl dispatcher only)") do |file|
+          @options[:output_file] = file
+        end
       end
     end
 
